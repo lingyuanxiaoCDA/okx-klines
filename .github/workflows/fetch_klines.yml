@@ -2,6 +2,11 @@ name: Fetch OKX K-line Data
 
 on:
   workflow_dispatch:
+  # 2026-12-04 加：改抓取脚本时自动跑一次（验证修复），不用等不可靠的 cron
+  push:
+    paths:
+      - 'fetch_klines.py'
+      - '.github/workflows/fetch_klines.yml'
   schedule:
     - cron: '0 */6 * * *'
 
