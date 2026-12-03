@@ -12,26 +12,28 @@ import urllib.error
 from datetime import datetime, timezone
 
 # OKX candles API - supports before/after pagination
-OKX_API = "https://www.okx.com/api/v5/market/candles"
+OKX_API = "https://www.okx.com/api/v5/market/history-candles"   # 2026-12-04 修：candles 只能取最近1440根
 
 # Symbol list
 SYMBOLS = ["BTC-USDT-SWAP", "ETH-USDT-SWAP", "SOL-USDT-SWAP", "DOGE-USDT-SWAP", "LINK-USDT-SWAP"]
 
 # Period mapping: (OKX bar param, file tag, max candles, interval_ms)
 PERIODS = [
-    ("1m",  "1m",  60000, 60_000),
-    ("5m",  "5m",  60000, 300_000),
-    ("15m", "15m", 30000, 900_000),
-    ("30m", "30m", 30000, 1_800_000),
-    ("1H",  "1H",  30000, 3_600_000),
-    ("4H",  "4H",  10000, 14_400_000),
-    ("1D",  "1D",  3000,  86_400_000),
+    # 2026-12-04 修：原配置 60000/30000 根在 history-candles 上要 600 页(150s/币)且仓库爆炸
+    # 改为"够用且可维护"：1m 7天 / 5m 35天 / 15m 52天 / 30m 104天 / 1H 208天 / 4H 500天 / 1D 8年
+    ("1m",  "1m",  10000, 60_000),
+    ("5m",  "5m",  10000, 300_000),
+    ("15m", "15m",  5000, 900_000),
+    ("30m", "30m",  5000, 1_800_000),
+    ("1H",  "1H",   5000, 3_600_000),
+    ("4H",  "4H",   3000, 14_400_000),
+    ("1D",  "1D",   3000,  86_400_000),
 ]
 
 OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 
 
-def fetch_page(symbol: str, bar: str, before: str = None) -> list:
+def fetch_page(symbol: str, bar: str, after: str = None) -> list:
     """Fetch a page of candles from OKX /market/candles.
     
     The 'before' parameter: pagination of records to return records earlier than 
@@ -39,9 +41,9 @@ def fetch_page(symbol: str, bar: str, before: str = None) -> list:
     
     OKX /market/candles returns up to 300 candles, newest first.
     """
-    url = f"{OKX_API}?instId={symbol}&bar={bar}&limit=300"
-    if before:
-        url += f"&before={before}"
+    url = f"{OKX_API}?instId={symbol}&bar={bar}&limit=100"
+    if after:
+        url += f"&after={after}"   # 2026-12-04 修：OKX 语义 after=更早（原 before 是取更新，方向反了）
     
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
@@ -87,7 +89,7 @@ def fetch_all_candles(symbol: str, bar: str, max_count: int, interval_ms: int) -
         oldest_ts = str(min(int(c[0]) for c in all_candles))
         
         try:
-            batch = fetch_page(symbol, bar, before=oldest_ts)
+            batch = fetch_page(symbol, bar, after=oldest_ts)
         except Exception as e:
             print(f"  Warning: {e}, retry in 3s...")
             time.sleep(3)
@@ -116,7 +118,7 @@ def fetch_all_candles(symbol: str, bar: str, max_count: int, interval_ms: int) -
             # Try going further back by subtracting interval
             oldest_ts = str(int(oldest_ts) - interval_ms * 300)
             try:
-                batch = fetch_page(symbol, bar, before=oldest_ts)
+                batch = fetch_page(symbol, bar, after=oldest_ts)
                 new_count = 0
                 for c in batch:
                     ts = c[0]
