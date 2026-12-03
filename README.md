@@ -70,3 +70,18 @@ okx-klines/
 ├── USAGE.md              # 使用示例
 └── .github/workflows/    # Actions（每 6h + push 触发）
 ```
+
+## 全球信息（2026-12-04 新增）
+
+```bash
+python fetch_news.py            # 新闻 + OKX 公告 + 经济日历
+```
+
+| 数据 | 文件 | 说明 |
+|---|---|---|
+| 新闻 | `news_crypto.json` | cryptocurrency.cv RSS，关键词过滤（crypto/macro）|
+| **上币公告** | `news_okx_listing.json` | **最强短期 alpha**（60 条，含 TRUMP/MOODENG）|
+| 下架公告 | `news_okx_delisting.json` | 10 条 |
+| 经济日历 | `news_econ_calendar.json` | ForexFactory 本周 77 条（非农/CPI/利率）|
+
+**未覆盖**：社交情绪（Twitter/Reddit）、链上数据、历史事件标注 —— 详见 [DATA_DICT.md](DATA_DICT.md) 第五节。

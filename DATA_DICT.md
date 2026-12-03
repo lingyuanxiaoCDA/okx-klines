@@ -106,3 +106,52 @@
 
 **⚠️ 已知缺陷**：`case_memory.npz` 的 `rel_btc` / `rel_btc12` 两列全为 0（构造 bug），
 有效特征实际是 58 个。详见 `quant_model/features.py` 的常数检测输出。
+
+
+---
+
+## 五、全球信息数据（2026-12-04 新增，`fetch_news.py`）
+
+### 5.1 crypto/宏观新闻 `news_crypto.json`
+
+| 字段 | 说明 |
+|---|---|
+| `data[].ts` | 发布时间（ms）|
+| `data[].title` / `desc` | 标题 / 摘要 |
+| `data[].url` | 原文链接（去重键）|
+| `data[].kw` | `crypto`（加密相关）/ `macro`（宏观/政策，可能传导）|
+
+**来源**：cryptocurrency.cv RSS（20 条/次，多次跑累积）
+**过滤**：关键词命中制（crypto 词表 + 宏观词表 Fed/CPI/tariff/SEC/ETF）
+**局限**：免费源覆盖有限；社交情绪（Twitter/Reddit）**未覆盖**
+
+### 5.2 OKX 交易所公告（最强短期 alpha）
+
+| 文件 | 内容 |
+|---|---|
+| `news_okx_listing.json` | **上币公告**（60 条已采，含 TRUMP/MOODENG/ZAMA）|
+| `news_okx_delisting.json` | 下架公告（10 条）|
+
+**为什么最有价值**：上币公告 -> 现货买盘涌入 -> 价格数分钟到数小时内暴涨。
+**这是纯 OHLCV 数据永远抓不到的信息**，也是事件驱动量化的核心 alpha 来源。
+
+### 5.3 经济日历 `news_econ_calendar.json`
+
+| 字段 | 说明 |
+|---|---|
+| `data[].ts` | 事件时间 |
+| `data[].title` / `country` / `impact` | 事件 / 国家 / 影响级别（High/Medium/Low）|
+| `data[].forecast` / `previous` | 预期值 / 前值 |
+
+**来源**：ForexFactory（faireconomy.media 镜像）
+**覆盖**：本周 77 条（非农/CPI/利率决议等）
+**读法**：High impact 事件前 1-2 小时波动放大，事件后常出现方向性行情
+
+### 5.4 仍未覆盖（诚实清单）
+
+| 缺什么 | 难点 | 可能方案 |
+|---|---|---|
+| 社交情绪（Twitter/Reddit/Telegram）| API 收费/限流严格 | LunarCrush / Santiment 付费 API |
+| 链上数据（巨鲸/交易所流入）| 免费源有限 | blockchain.com API（基础）/ Glassnode（付费）|
+| 历史事件标注（2021-2026 大事）| 需人工或 LLM 标注 | 从新闻历史反推 + 人工确认 |
+| GDELT 全球事件 | 限速 1 次/5 秒 | 单独脚本按需跑（政策/地缘）|

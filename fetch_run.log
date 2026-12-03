@@ -1,0 +1,229 @@
+
+Fetching BTC-USDT-SWAP 1m (target: 10000)...
+  Initial: 100 candles (ts range: 1796318700000 ~ 1796324640000)
+  Progress: 200/10000
+  Progress: 3000/10000
+  Progress: 3100/10000
+  Progress: 3200/10000
+  Progress: 6000/10000
+  Progress: 6100/10000
+  Progress: 6200/10000
+  Progress: 9000/10000
+  Progress: 9100/10000
+  Progress: 9200/10000
+  OK: data_btc_1m.json: 10000 candles
+
+Fetching BTC-USDT-SWAP 5m (target: 10000)...
+  Initial: 100 candles (ts range: 1796294700000 ~ 1796324400000)
+  Progress: 200/10000
+  Progress: 3000/10000
+  Progress: 3100/10000
+  Progress: 3200/10000
+  Progress: 6000/10000
+  Progress: 6100/10000
+  Progress: 6200/10000
+  Progress: 9000/10000
+  Progress: 9100/10000
+  Progress: 9200/10000
+  OK: data_btc_5m.json: 10000 candles
+
+Fetching BTC-USDT-SWAP 15m (target: 5000)...
+  Initial: 100 candles (ts range: 1796235300000 ~ 1796324400000)
+  Progress: 200/5000
+  Progress: 3000/5000
+  Progress: 3100/5000
+  Progress: 3200/5000
+  OK: data_btc_15m.json: 5000 candles
+
+Fetching BTC-USDT-SWAP 30m (target: 5000)...
+  Initial: 100 candles (ts range: 1796146200000 ~ 1796324400000)
+  Progress: 200/5000
+  Progress: 3000/5000
+  Progress: 3100/5000
+  Progress: 3200/5000
+  OK: data_btc_30m.json: 5000 candles
+
+Fetching BTC-USDT-SWAP 1H (target: 5000)...
+  Initial: 100 candles (ts range: 1795968000000 ~ 1796324400000)
+  Progress: 200/5000
+  Progress: 3000/5000
+  Progress: 3100/5000
+  Progress: 3200/5000
+  OK: data_btc_1H.json: 5000 candles
+
+Fetching BTC-USDT-SWAP 4H (target: 3000)...
+  Initial: 100 candles (ts range: 1794888000000 ~ 1796313600000)
+  Progress: 200/3000
+  Progress: 3000/3000
+  OK: data_btc_4H.json: 3000 candles
+
+Fetching BTC-USDT-SWAP 1D (target: 3000)...
+  Initial: 100 candles (ts range: 1787760000000 ~ 1796313600000)
+  Progress: 200/3000
+  Empty batch, no more data (2564 total)
+  OK: data_btc_1D.json: 2564 candles
+
+Fetching ETH-USDT-SWAP 1m (target: 10000)...
+  Initial: 100 candles (ts range: 1796318820000 ~ 1796324760000)
+  Progress: 200/10000
+  Progress: 3000/10000
+  Progress: 3100/10000
+  Progress: 3200/10000
+  Progress: 6000/10000
+  Progress: 6100/10000
+  Progress: 6200/10000
+  Progress: 9000/10000
+  Progress: 9100/10000
+  Progress: 9200/10000
+  OK: data_eth_1m.json: 10000 candles
+
+Fetching ETH-USDT-SWAP 5m (target: 10000)...
+  Initial: 100 candles (ts range: 1796295000000 ~ 1796324700000)
+  Progress: 200/10000
+  Progress: 3000/10000
+  Progress: 3100/10000
+  Progress: 3200/10000
+  Progress: 6000/10000
+  Progress: 6100/10000
+  Progress: 6200/10000
+  Progress: 9000/10000
+  Progress: 9100/10000
+  Progress: 9200/10000
+  OK: data_eth_5m.json: 10000 candles
+
+Fetching ETH-USDT-SWAP 15m (target: 5000)...
+  Initial: 100 candles (ts range: 1796235300000 ~ 1796324400000)
+  Progress: 200/5000
+  Progress: 3000/5000
+  Progress: 3100/5000
+  Progress: 3200/5000
+  OK: data_eth_15m.json: 5000 candles
+
+Fetching ETH-USDT-SWAP 30m (target: 5000)...
+  Initial: 100 candles (ts range: 1796146200000 ~ 1796324400000)
+  Progress: 200/5000
+  Progress: 3000/5000
+  Progress: 3100/5000
+  Progress: 3200/5000
+  OK: data_eth_30m.json: 5000 candles
+
+Fetching ETH-USDT-SWAP 1H (target: 5000)...
+  Initial: 100 candles (ts range: 1795968000000 ~ 1796324400000)
+  Progress: 200/5000
+  Progress: 3000/5000
+  Progress: 3100/5000
+  Progress: 3200/5000
+  Warning: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>, retry in 3s...
+  Warning: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>, retry in 3s...
+  Warning: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>, retry in 3s...
+  OK: data_eth_1H.json: 4200 candles
+
+Fetching ETH-USDT-SWAP 4H (target: 3000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching ETH-USDT-SWAP 1D (target: 3000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching SOL-USDT-SWAP 1m (target: 10000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching SOL-USDT-SWAP 5m (target: 10000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching SOL-USDT-SWAP 15m (target: 5000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching SOL-USDT-SWAP 30m (target: 5000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching SOL-USDT-SWAP 1H (target: 5000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching SOL-USDT-SWAP 4H (target: 3000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching SOL-USDT-SWAP 1D (target: 3000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching DOGE-USDT-SWAP 1m (target: 10000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching DOGE-USDT-SWAP 5m (target: 10000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching DOGE-USDT-SWAP 15m (target: 5000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching DOGE-USDT-SWAP 30m (target: 5000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching DOGE-USDT-SWAP 1H (target: 5000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching DOGE-USDT-SWAP 4H (target: 3000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching DOGE-USDT-SWAP 1D (target: 3000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching LINK-USDT-SWAP 1m (target: 10000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching LINK-USDT-SWAP 5m (target: 10000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching LINK-USDT-SWAP 15m (target: 5000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching LINK-USDT-SWAP 30m (target: 5000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching LINK-USDT-SWAP 1H (target: 5000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching LINK-USDT-SWAP 4H (target: 3000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+Fetching LINK-USDT-SWAP 1D (target: 3000)...
+  ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+
+============================================================
+Data Fetch Summary
+============================================================
+  [OK] data_btc_1m.json: 10000 [OK]
+  [OK] data_btc_5m.json: 10000 [OK]
+  [OK] data_btc_15m.json: 5000 [OK]
+  [OK] data_btc_30m.json: 5000 [OK]
+  [OK] data_btc_1H.json: 5000 [OK]
+  [OK] data_btc_4H.json: 3000 [OK]
+  [OK] data_btc_1D.json: 2564 [OK]
+  [OK] data_eth_1m.json: 10000 [OK]
+  [OK] data_eth_5m.json: 10000 [OK]
+  [OK] data_eth_15m.json: 5000 [OK]
+  [OK] data_eth_30m.json: 5000 [OK]
+  [OK] data_eth_1H.json: 4200 [OK]
+  [FAIL] data_eth_4H.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_eth_1D.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_sol_1m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_sol_5m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_sol_15m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_sol_30m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_sol_1H.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_sol_4H.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_sol_1D.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_doge_1m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_doge_5m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_doge_15m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_doge_30m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_doge_1H.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_doge_4H.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_doge_1D.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_link_1m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_link_5m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_link_15m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_link_30m.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_link_1H.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_link_4H.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+  [FAIL] data_link_1D.json: 0 [ERROR: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>]
+
+Total: 12/35 files, 74764 candles
