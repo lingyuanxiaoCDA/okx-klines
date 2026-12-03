@@ -155,3 +155,63 @@
 | 链上数据（巨鲸/交易所流入）| 免费源有限 | blockchain.com API（基础）/ Glassnode（付费）|
 | 历史事件标注（2021-2026 大事）| 需人工或 LLM 标注 | 从新闻历史反推 + 人工确认 |
 | GDELT 全球事件 | 限速 1 次/5 秒 | 单独脚本按需跑（政策/地缘）|
+
+
+---
+
+## 六、事件标记契约（`events.py`，2026-12-04 新增）
+
+> 用户要求：「不要忘了对准时间戳加标记」
+
+### 6.1 事件源（按可信度排序）
+
+| 源 | 字段 | 精度 | 来源 |
+|---|---|---|---|
+| **官方上市时间** | `listTime` | ms | OKX `/public/instruments`（需 API）|
+| **公告发布时间** | `pTime` → `ts` | ms | `news_okx_listing.json`（本地已有）|
+| 首根 K 线时间 | `data[0].ts` | ms | 兜底（实际可交易时刻）|
+
+### 6.2 标记列（`mark_events()` 输出）
+
+| 列 | 类型 | 含义 |
+|---|---|---|
+| `is_event` | 0/1 | 该根 K 线是否命中事件 |
+| `event_type` | str | `listing` / `delisting` / `econ` / `news` |
+| `event_dir` | -1/0/+1 | 事件方向（利空/中性/利多）|
+| `event_strength` | 1-3 | 强度（`launch`=3，`list`=2，新闻=1）|
+| `hours_since` | float | 距最近过去事件的小时数（NaN=无）|
+| `event_decay` | float | `exp(-h/24)` 影响衰减 |
+
+### 6.3 三条纪律
+
+1. **事件时间必须 <= K 线时间**（不能用未来事件标过去 → 防前视）
+2. **同一根多事件取优先级最高**：`listing(4) > delisting(3) > econ(2) > news(1)`
+3. **`hours_since` 只在窗口内有效**（默认 48h，超窗口设 NaN，避免远期污染）
+
+### 6.4 初步验证（BTC 1D，22 事件 / 8 年）
+
+```
+事件类型      n    1d       3d        7d
+listing      12  -0.69%   -0.93%    +2.35%
+delisting     7  -0.53%   +3.22%    +5.92%   (86% 正)
+econ          3  -5.11%  -14.65%    --       (100% 负)
+全样本           +0.12%   +0.37%    +0.89%
+```
+
+**注意**：上表是标记在 **BTC** 上的市场层面影响；单币 alpha（如 TRUMP 上币 → TRUMP 自身涨幅）
+需要该币自己的 K 线，属待验证项。
+
+### 6.5 用法
+
+```python
+import json, pandas as pd, events as EV
+
+d = json.load(open("data/data_btc_1D.json"))
+df = pd.DataFrame(d["data"])
+df["dt"] = pd.to_datetime(df["ts"], unit="ms", utc=True)
+df = df.set_index("dt").sort_index()
+
+evs = EV.all_events()                    # 全部事件（listing/delisting/econ/news）
+df2 = EV.mark_events(df, evs, window_hours=72, code="BTC")   # code 过滤该币相关
+print(df2[df2["is_event"] == 1][["event_type", "event_dir", "hours_since"]])
+```
