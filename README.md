@@ -30,3 +30,43 @@ JSON files in `data/` directory:
 git pull origin main
 # Data files in data/
 ```
+
+
+---
+
+## 情绪 / 衍生品数据（2026-12-04 新增）
+
+除 K 线外，`fetch_sentiment.py` 采集四类情绪指标（全部免费公开接口）：
+
+| 数据 | 文件 | 频率 | 时间范围 | 读法 |
+|---|---|---|---|---|
+| 资金费率 | `sentiment_funding_<sym>.json` | 8h | 约 3 个月 | 正=多头拥挤 / 负=空头拥挤 |
+| 持仓量 | `sentiment_oi_<sym>.json` | 日 | 约 6 个月 | OI 暴涨+横盘=变盘前兆 |
+| 长短期持仓比 | `sentiment_ls_ratio_<sym>.json` | 小时 | 约 1 个月 | 散户多头拥挤=反向信号 |
+| **恐惧贪婪指数** | `sentiment_fng_market.json` | 日 | **2018 至今（8.8 年）** | <20 底部区 / >80 顶部区 |
+
+```bash
+python fetch_sentiment.py              # 全量（16 文件，约 10 秒）
+python fetch_sentiment.py --type fng   # 只抓恐惧贪婪
+```
+
+**硬限制**：OKX 只提供约 3 个月的 funding/OI 历史，长历史量化模型只能用 `fng`。
+
+## 文档
+
+- **[DATA_DICT.md](DATA_DICT.md)** — 所有字段的语义/单位/时间范围/已知限制
+- **[USAGE.md](USAGE.md)** — 从加载数据到喂模型的完整示例（含 6 个踩过的坑）
+
+## 目录结构
+
+```
+okx-klines/
+├── fetch_klines.py       # K 线抓取（5 币 × 7 周期）
+├── fetch_sentiment.py    # 情绪抓取（funding/OI/长短期比/fng）
+├── data/
+│   ├── data_<sym>_<period>.json       # K 线
+│   └── sentiment_<type>_<sym>.json    # 情绪
+├── DATA_DICT.md          # 数据字典
+├── USAGE.md              # 使用示例
+└── .github/workflows/    # Actions（每 6h + push 触发）
+```
