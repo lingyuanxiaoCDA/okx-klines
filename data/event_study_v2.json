@@ -1,0 +1,162 @@
+{
+ "baseline": {
+  "5m": {
+   "n": 1578235,
+   "mean": 0.0006,
+   "median": 0.0,
+   "pos_ratio": 0.486
+  },
+  "15m": {
+   "n": 1578225,
+   "mean": 0.0017,
+   "median": 0.0,
+   "pos_ratio": 0.492
+  },
+  "30m": {
+   "n": 1578210,
+   "mean": 0.0034,
+   "median": 0.0,
+   "pos_ratio": 0.497
+  },
+  "1h": {
+   "n": 1578180,
+   "mean": 0.0068,
+   "median": 0.0009,
+   "pos_ratio": 0.5
+  },
+  "2h": {
+   "n": 1578120,
+   "mean": 0.0133,
+   "median": 0.0094,
+   "pos_ratio": 0.504
+  },
+  "8h": {
+   "n": 1577760,
+   "mean": 0.0524,
+   "median": 0.03,
+   "pos_ratio": 0.508
+  },
+  "24h": {
+   "n": 1576800,
+   "mean": 0.156,
+   "median": 0.0497,
+   "pos_ratio": 0.507
+  }
+ },
+ "results": {
+  "listing": {
+   "label": "上币公告（市场层面）",
+   "n_events": 13,
+   "n_samples": 65,
+   "horizons": {
+    "5m": {
+     "n": 65,
+     "mean": -0.031,
+     "median": -0.013,
+     "pos_ratio": 0.431,
+     "std": 0.26
+    },
+    "15m": {
+     "n": 65,
+     "mean": -0.071,
+     "median": -0.04,
+     "pos_ratio": 0.354,
+     "std": 0.38
+    },
+    "30m": {
+     "n": 65,
+     "mean": -0.026,
+     "median": 0.023,
+     "pos_ratio": 0.569,
+     "std": 0.68
+    },
+    "1h": {
+     "n": 65,
+     "mean": -0.038,
+     "median": -0.021,
+     "pos_ratio": 0.446,
+     "std": 1.1
+    },
+    "2h": {
+     "n": 65,
+     "mean": 0.143,
+     "median": 0.047,
+     "pos_ratio": 0.508,
+     "std": 1.66
+    },
+    "8h": {
+     "n": 65,
+     "mean": 0.202,
+     "median": 0.31,
+     "pos_ratio": 0.585,
+     "std": 3.15
+    },
+    "24h": {
+     "n": 65,
+     "mean": 0.139,
+     "median": 0.296,
+     "pos_ratio": 0.523,
+     "std": 3.84
+    }
+   }
+  },
+  "delisting": {
+   "label": "下架公告（市场层面）",
+   "n_events": 10,
+   "n_samples": 50,
+   "horizons": {
+    "5m": {
+     "n": 50,
+     "mean": -0.002,
+     "median": 0.009,
+     "pos_ratio": 0.52,
+     "std": 0.18
+    },
+    "15m": {
+     "n": 50,
+     "mean": 0.074,
+     "median": -0.001,
+     "pos_ratio": 0.48,
+     "std": 0.36
+    },
+    "30m": {
+     "n": 50,
+     "mean": 0.06,
+     "median": 0.008,
+     "pos_ratio": 0.5,
+     "std": 0.37
+    },
+    "1h": {
+     "n": 50,
+     "mean": 0.154,
+     "median": 0.057,
+     "pos_ratio": 0.58,
+     "std": 0.5
+    },
+    "2h": {
+     "n": 50,
+     "mean": -0.083,
+     "median": -0.027,
+     "pos_ratio": 0.48,
+     "std": 0.97
+    },
+    "8h": {
+     "n": 50,
+     "mean": -0.373,
+     "median": -0.497,
+     "pos_ratio": 0.32,
+     "std": 1.76
+    },
+    "24h": {
+     "n": 50,
+     "mean": -0.793,
+     "median": -0.735,
+     "pos_ratio": 0.3,
+     "std": 2.73
+    }
+   }
+  }
+ },
+ "generated_at": "2026-12-04 02:31:21 UTC",
+ "data": "axis_3y 2023-10-01..2026-09-30, 5 syms, 5m bars"
+}
