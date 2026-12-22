@@ -1,6 +1,6 @@
 
 Fetching BTC-USDT-SWAP 1m (target: 10000)...
-  Initial: 100 candles (ts range: 1797855720000 ~ 1797861660000)
+  Initial: 100 candles (ts range: 1797891540000 ~ 1797897480000)
   Progress: 200/10000
   Progress: 3000/10000
   Progress: 3100/10000
@@ -14,7 +14,7 @@ Fetching BTC-USDT-SWAP 1m (target: 10000)...
   OK: data_btc_1m.json: 10000 candles
 
 Fetching BTC-USDT-SWAP 5m (target: 10000)...
-  Initial: 100 candles (ts range: 1797831900000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797867600000 ~ 1797897300000)
   Progress: 200/10000
   Progress: 3000/10000
   Progress: 3100/10000
@@ -28,7 +28,7 @@ Fetching BTC-USDT-SWAP 5m (target: 10000)...
   OK: data_btc_5m.json: 10000 candles
 
 Fetching BTC-USDT-SWAP 15m (target: 5000)...
-  Initial: 100 candles (ts range: 1797772500000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797807600000 ~ 1797896700000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -36,7 +36,7 @@ Fetching BTC-USDT-SWAP 15m (target: 5000)...
   OK: data_btc_15m.json: 5000 candles
 
 Fetching BTC-USDT-SWAP 30m (target: 5000)...
-  Initial: 100 candles (ts range: 1797683400000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797719400000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -44,7 +44,7 @@ Fetching BTC-USDT-SWAP 30m (target: 5000)...
   OK: data_btc_30m.json: 5000 candles
 
 Fetching BTC-USDT-SWAP 1H (target: 5000)...
-  Initial: 100 candles (ts range: 1797505200000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797541200000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -52,19 +52,19 @@ Fetching BTC-USDT-SWAP 1H (target: 5000)...
   OK: data_btc_1H.json: 5000 candles
 
 Fetching BTC-USDT-SWAP 4H (target: 3000)...
-  Initial: 100 candles (ts range: 1796428800000 ~ 1797854400000)
+  Initial: 100 candles (ts range: 1796472000000 ~ 1797897600000)
   Progress: 200/3000
   Progress: 3000/3000
   OK: data_btc_4H.json: 3000 candles
 
 Fetching BTC-USDT-SWAP 1D (target: 3000)...
-  Initial: 100 candles (ts range: 1789228800000 ~ 1797782400000)
+  Initial: 100 candles (ts range: 1789315200000 ~ 1797868800000)
   Progress: 200/3000
-  Empty batch, no more data (2581 total)
-  OK: data_btc_1D.json: 2581 candles
+  Empty batch, no more data (2582 total)
+  OK: data_btc_1D.json: 2582 candles
 
 Fetching ETH-USDT-SWAP 1m (target: 10000)...
-  Initial: 100 candles (ts range: 1797855840000 ~ 1797861780000)
+  Initial: 100 candles (ts range: 1797891720000 ~ 1797897660000)
   Progress: 200/10000
   Progress: 3000/10000
   Progress: 3100/10000
@@ -78,7 +78,7 @@ Fetching ETH-USDT-SWAP 1m (target: 10000)...
   OK: data_eth_1m.json: 10000 candles
 
 Fetching ETH-USDT-SWAP 5m (target: 10000)...
-  Initial: 100 candles (ts range: 1797831900000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797867900000 ~ 1797897600000)
   Progress: 200/10000
   Progress: 3000/10000
   Progress: 3100/10000
@@ -92,7 +92,7 @@ Fetching ETH-USDT-SWAP 5m (target: 10000)...
   OK: data_eth_5m.json: 10000 candles
 
 Fetching ETH-USDT-SWAP 15m (target: 5000)...
-  Initial: 100 candles (ts range: 1797772500000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797808500000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -100,7 +100,7 @@ Fetching ETH-USDT-SWAP 15m (target: 5000)...
   OK: data_eth_15m.json: 5000 candles
 
 Fetching ETH-USDT-SWAP 30m (target: 5000)...
-  Initial: 100 candles (ts range: 1797683400000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797719400000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -108,7 +108,7 @@ Fetching ETH-USDT-SWAP 30m (target: 5000)...
   OK: data_eth_30m.json: 5000 candles
 
 Fetching ETH-USDT-SWAP 1H (target: 5000)...
-  Initial: 100 candles (ts range: 1797505200000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797541200000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -116,19 +116,19 @@ Fetching ETH-USDT-SWAP 1H (target: 5000)...
   OK: data_eth_1H.json: 5000 candles
 
 Fetching ETH-USDT-SWAP 4H (target: 3000)...
-  Initial: 100 candles (ts range: 1796428800000 ~ 1797854400000)
+  Initial: 100 candles (ts range: 1796472000000 ~ 1797897600000)
   Progress: 200/3000
   Progress: 3000/3000
   OK: data_eth_4H.json: 3000 candles
 
 Fetching ETH-USDT-SWAP 1D (target: 3000)...
-  Initial: 100 candles (ts range: 1789228800000 ~ 1797782400000)
+  Initial: 100 candles (ts range: 1789315200000 ~ 1797868800000)
   Progress: 200/3000
-  Empty batch, no more data (2579 total)
-  OK: data_eth_1D.json: 2579 candles
+  Empty batch, no more data (2580 total)
+  OK: data_eth_1D.json: 2580 candles
 
 Fetching SOL-USDT-SWAP 1m (target: 10000)...
-  Initial: 100 candles (ts range: 1797855960000 ~ 1797861900000)
+  Initial: 100 candles (ts range: 1797891840000 ~ 1797897780000)
   Progress: 200/10000
   Progress: 3000/10000
   Progress: 3100/10000
@@ -142,7 +142,7 @@ Fetching SOL-USDT-SWAP 1m (target: 10000)...
   OK: data_sol_1m.json: 10000 candles
 
 Fetching SOL-USDT-SWAP 5m (target: 10000)...
-  Initial: 100 candles (ts range: 1797832200000 ~ 1797861900000)
+  Initial: 100 candles (ts range: 1797867900000 ~ 1797897600000)
   Progress: 200/10000
   Progress: 3000/10000
   Progress: 3100/10000
@@ -156,7 +156,7 @@ Fetching SOL-USDT-SWAP 5m (target: 10000)...
   OK: data_sol_5m.json: 10000 candles
 
 Fetching SOL-USDT-SWAP 15m (target: 5000)...
-  Initial: 100 candles (ts range: 1797772500000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797808500000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -164,7 +164,7 @@ Fetching SOL-USDT-SWAP 15m (target: 5000)...
   OK: data_sol_15m.json: 5000 candles
 
 Fetching SOL-USDT-SWAP 30m (target: 5000)...
-  Initial: 100 candles (ts range: 1797683400000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797719400000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -172,7 +172,7 @@ Fetching SOL-USDT-SWAP 30m (target: 5000)...
   OK: data_sol_30m.json: 5000 candles
 
 Fetching SOL-USDT-SWAP 1H (target: 5000)...
-  Initial: 100 candles (ts range: 1797505200000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797541200000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -180,19 +180,19 @@ Fetching SOL-USDT-SWAP 1H (target: 5000)...
   OK: data_sol_1H.json: 5000 candles
 
 Fetching SOL-USDT-SWAP 4H (target: 3000)...
-  Initial: 100 candles (ts range: 1796428800000 ~ 1797854400000)
+  Initial: 100 candles (ts range: 1796472000000 ~ 1797897600000)
   Progress: 200/3000
   Progress: 3000/3000
   OK: data_sol_4H.json: 3000 candles
 
 Fetching SOL-USDT-SWAP 1D (target: 3000)...
-  Initial: 100 candles (ts range: 1789228800000 ~ 1797782400000)
+  Initial: 100 candles (ts range: 1789315200000 ~ 1797868800000)
   Progress: 200/3000
-  Empty batch, no more data (2160 total)
-  OK: data_sol_1D.json: 2160 candles
+  Empty batch, no more data (2161 total)
+  OK: data_sol_1D.json: 2161 candles
 
 Fetching DOGE-USDT-SWAP 1m (target: 10000)...
-  Initial: 100 candles (ts range: 1797856140000 ~ 1797862080000)
+  Initial: 100 candles (ts range: 1797892020000 ~ 1797897960000)
   Progress: 200/10000
   Progress: 3000/10000
   Progress: 3100/10000
@@ -206,7 +206,7 @@ Fetching DOGE-USDT-SWAP 1m (target: 10000)...
   OK: data_doge_1m.json: 10000 candles
 
 Fetching DOGE-USDT-SWAP 5m (target: 10000)...
-  Initial: 100 candles (ts range: 1797832200000 ~ 1797861900000)
+  Initial: 100 candles (ts range: 1797868200000 ~ 1797897900000)
   Progress: 200/10000
   Progress: 3000/10000
   Progress: 3100/10000
@@ -220,7 +220,7 @@ Fetching DOGE-USDT-SWAP 5m (target: 10000)...
   OK: data_doge_5m.json: 10000 candles
 
 Fetching DOGE-USDT-SWAP 15m (target: 5000)...
-  Initial: 100 candles (ts range: 1797772500000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797808500000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -228,7 +228,7 @@ Fetching DOGE-USDT-SWAP 15m (target: 5000)...
   OK: data_doge_15m.json: 5000 candles
 
 Fetching DOGE-USDT-SWAP 30m (target: 5000)...
-  Initial: 100 candles (ts range: 1797683400000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797719400000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -236,7 +236,7 @@ Fetching DOGE-USDT-SWAP 30m (target: 5000)...
   OK: data_doge_30m.json: 5000 candles
 
 Fetching DOGE-USDT-SWAP 1H (target: 5000)...
-  Initial: 100 candles (ts range: 1797505200000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797541200000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -244,19 +244,19 @@ Fetching DOGE-USDT-SWAP 1H (target: 5000)...
   OK: data_doge_1H.json: 5000 candles
 
 Fetching DOGE-USDT-SWAP 4H (target: 3000)...
-  Initial: 100 candles (ts range: 1796428800000 ~ 1797854400000)
+  Initial: 100 candles (ts range: 1796472000000 ~ 1797897600000)
   Progress: 200/3000
   Progress: 3000/3000
   OK: data_doge_4H.json: 3000 candles
 
 Fetching DOGE-USDT-SWAP 1D (target: 3000)...
-  Initial: 100 candles (ts range: 1789228800000 ~ 1797782400000)
+  Initial: 100 candles (ts range: 1789315200000 ~ 1797868800000)
   Progress: 200/3000
-  Empty batch, no more data (2356 total)
-  OK: data_doge_1D.json: 2356 candles
+  Empty batch, no more data (2357 total)
+  OK: data_doge_1D.json: 2357 candles
 
 Fetching LINK-USDT-SWAP 1m (target: 10000)...
-  Initial: 100 candles (ts range: 1797856260000 ~ 1797862200000)
+  Initial: 100 candles (ts range: 1797892140000 ~ 1797898080000)
   Progress: 200/10000
   Progress: 3000/10000
   Progress: 3100/10000
@@ -270,7 +270,7 @@ Fetching LINK-USDT-SWAP 1m (target: 10000)...
   OK: data_link_1m.json: 10000 candles
 
 Fetching LINK-USDT-SWAP 5m (target: 10000)...
-  Initial: 100 candles (ts range: 1797832500000 ~ 1797862200000)
+  Initial: 100 candles (ts range: 1797868200000 ~ 1797897900000)
   Progress: 200/10000
   Progress: 3000/10000
   Progress: 3100/10000
@@ -284,7 +284,7 @@ Fetching LINK-USDT-SWAP 5m (target: 10000)...
   OK: data_link_5m.json: 10000 candles
 
 Fetching LINK-USDT-SWAP 15m (target: 5000)...
-  Initial: 100 candles (ts range: 1797772500000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797808500000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -292,7 +292,7 @@ Fetching LINK-USDT-SWAP 15m (target: 5000)...
   OK: data_link_15m.json: 5000 candles
 
 Fetching LINK-USDT-SWAP 30m (target: 5000)...
-  Initial: 100 candles (ts range: 1797683400000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797719400000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -300,7 +300,7 @@ Fetching LINK-USDT-SWAP 30m (target: 5000)...
   OK: data_link_30m.json: 5000 candles
 
 Fetching LINK-USDT-SWAP 1H (target: 5000)...
-  Initial: 100 candles (ts range: 1797505200000 ~ 1797861600000)
+  Initial: 100 candles (ts range: 1797541200000 ~ 1797897600000)
   Progress: 200/5000
   Progress: 3000/5000
   Progress: 3100/5000
@@ -308,16 +308,16 @@ Fetching LINK-USDT-SWAP 1H (target: 5000)...
   OK: data_link_1H.json: 5000 candles
 
 Fetching LINK-USDT-SWAP 4H (target: 3000)...
-  Initial: 100 candles (ts range: 1796428800000 ~ 1797854400000)
+  Initial: 100 candles (ts range: 1796472000000 ~ 1797897600000)
   Progress: 200/3000
   Progress: 3000/3000
   OK: data_link_4H.json: 3000 candles
 
 Fetching LINK-USDT-SWAP 1D (target: 3000)...
-  Initial: 100 candles (ts range: 1789228800000 ~ 1797782400000)
+  Initial: 100 candles (ts range: 1789315200000 ~ 1797868800000)
   Progress: 200/3000
-  Empty batch, no more data (2482 total)
-  OK: data_link_1D.json: 2482 candles
+  Empty batch, no more data (2483 total)
+  OK: data_link_1D.json: 2483 candles
 
 ============================================================
 Data Fetch Summary
@@ -328,34 +328,34 @@ Data Fetch Summary
   [OK] data_btc_30m.json: 5000 [OK]
   [OK] data_btc_1H.json: 5000 [OK]
   [OK] data_btc_4H.json: 3000 [OK]
-  [OK] data_btc_1D.json: 2581 [OK]
+  [OK] data_btc_1D.json: 2582 [OK]
   [OK] data_eth_1m.json: 10000 [OK]
   [OK] data_eth_5m.json: 10000 [OK]
   [OK] data_eth_15m.json: 5000 [OK]
   [OK] data_eth_30m.json: 5000 [OK]
   [OK] data_eth_1H.json: 5000 [OK]
   [OK] data_eth_4H.json: 3000 [OK]
-  [OK] data_eth_1D.json: 2579 [OK]
+  [OK] data_eth_1D.json: 2580 [OK]
   [OK] data_sol_1m.json: 10000 [OK]
   [OK] data_sol_5m.json: 10000 [OK]
   [OK] data_sol_15m.json: 5000 [OK]
   [OK] data_sol_30m.json: 5000 [OK]
   [OK] data_sol_1H.json: 5000 [OK]
   [OK] data_sol_4H.json: 3000 [OK]
-  [OK] data_sol_1D.json: 2160 [OK]
+  [OK] data_sol_1D.json: 2161 [OK]
   [OK] data_doge_1m.json: 10000 [OK]
   [OK] data_doge_5m.json: 10000 [OK]
   [OK] data_doge_15m.json: 5000 [OK]
   [OK] data_doge_30m.json: 5000 [OK]
   [OK] data_doge_1H.json: 5000 [OK]
   [OK] data_doge_4H.json: 3000 [OK]
-  [OK] data_doge_1D.json: 2356 [OK]
+  [OK] data_doge_1D.json: 2357 [OK]
   [OK] data_link_1m.json: 10000 [OK]
   [OK] data_link_5m.json: 10000 [OK]
   [OK] data_link_15m.json: 5000 [OK]
   [OK] data_link_30m.json: 5000 [OK]
   [OK] data_link_1H.json: 5000 [OK]
   [OK] data_link_4H.json: 3000 [OK]
-  [OK] data_link_1D.json: 2482 [OK]
+  [OK] data_link_1D.json: 2483 [OK]
 
-Total: 35/35 files, 202158 candles
+Total: 35/35 files, 202163 candles
